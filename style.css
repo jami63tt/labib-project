@@ -1,0 +1,294 @@
+ul {
+    list-style: none;
+    display: flex;
+    
+    float: right;
+    margin-right: 300px;
+    
+
+
+}
+nav {
+    background-color:white;
+
+    margin-top: -9px;
+    margin-right: -15px;
+    align-content: center;
+
+}
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+  
+}
+nav ul li a{
+   font-family: poppins, sans-serif;
+
+    padding: 22px ;
+
+}
+nav ul li{
+    margin-top: 10px;
+}
+
+.logo{
+    width: 50px;
+    height: 50px;
+    margin-top: 12px;
+    margin-left: 300px;
+
+    
+}
+
+
+
+.image {
+    width: 1920px;
+    height: 720px;
+    margin-bottom: 1px;
+    position: relative;
+
+
+
+}
+.dog {
+    width: 700px;
+    height: 700px;
+    margin-left: 1000px;
+    margin-top: -680px;
+    position: absolute;
+    
+}
+.write {
+    width: 400px;
+    height: 400px;
+    margin-left: 300px;
+    margin-top: -600px;
+    position: absolute;
+    color: white;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    
+
+}
+
+.Y{
+    color: white;
+    font-size: 50px;
+    font-weight: bold;
+
+}
+.lorem{
+    font-size: 18px;
+    
+
+}
+
+.Contact {
+    background-color: white;
+    color: #25d940;
+    width:200px;
+    height: 50px;
+   border: none;
+   border-radius: 30px;
+    position: absolute;
+    margin-left: 300px;
+    margin-top:-300px
+    
+    
+
+}
+.Contact a {
+    font-size: 20px;
+}
+.Contact a {
+    text-decoration: none;
+    color: #25d940;
+    
+}
+.Contact:hover {
+    background-color: black;
+    color:white;
+    transition: 0.3s ease;
+}
+.Contact a:hover{
+    color:white;
+    transition: 0.3s ease;
+}
+.services {
+    text-align: center;
+    font-family: poppins, sans-serif;
+    margin-top: 80px;
+    font-size: 70px;
+    color: rgb(34, 34, 34);
+}
+.servicebox {
+ background-color: white;
+ margin-top: -26px;
+ 
+}
+.paragraph {
+    text-align: center;
+    justify-content: center;
+    margin-top: -70px;
+    color: rgb(95, 96, 95);
+    font-family: poppins, sans-serif;
+}
+.healthbox {
+    background-color: white;
+    width: 350px;
+    height: 400px;
+    margin-left: 300px;
+    border-radius: 30px;
+    border: 4px solid skyblue;
+     box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.1);
+
+
+}
+nav ul li a:hover{
+    color:white;
+    background-color: black;
+
+    
+
+
+    
+    transition: 0.3s ease;
+}
+.WEcare {
+    font-size: 100px;
+    
+
+}
+.Healthymeal {
+    text-align: center;
+    font-size: 30px;
+    color: black;
+    font-family: poppins, sans-serif;
+    margin-top: -20px;
+}
+.HL {
+    text-align: center;
+    color: black;
+    font-size: 15px;
+    font-family: poppins, sans-serif;
+    margin-top: 10px;
+}
+.dhon {
+    width: 200px;
+    height: 200px;
+    margin-left: 80px;
+    margin-top: 20px;
+}
+.Vaccination {
+    text-align: center;
+    font-size: 30px;
+    color: black;
+    font-family: poppins, sans-serif;
+    margin-top: -20px;
+}
+.VL {
+    text-align: center;
+    color: black;
+    font-size: 15px;
+    font-family: poppins, sans-serif;
+    margin-top: 10px;
+}
+.dhon2 {
+    width: 200px;
+    height: 200px;
+    margin-left: 80px;
+    margin-top: 20px;
+}
+.vaccinationbox {
+    background-color: white;
+    width: 350px;
+    height: 400px;
+    margin-left: 700px;
+    margin-top: -407px;
+    border-radius: 30px;
+    border: 4px solid skyblue;
+     box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.1);
+
+
+}
+.new {
+
+
+    
+      
+}
+.Groomingbox {
+    background-color: white;
+    width: 350px;
+    height: 400px;
+    margin-left: 1100px;
+    margin-top: -407px;
+    border-radius: 30px;
+    border: 4px solid skyblue;
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.1);
+
+
+}
+.Grooming {
+    text-align: center;
+    font-size: 30px;
+    color: black;
+    font-family: poppins, sans-serif;
+    margin-top: -20px;
+}
+.GL {
+    text-align: center;
+    color: black;
+    font-size: 15px;
+    font-family: poppins, sans-serif;
+    margin-top: 10px;
+}
+.dhon3 {
+    width: 200px;
+    height: 200px;
+    margin-left: 80px;
+    margin-top: 20px;
+}
+.groomingbox {
+    background-color: white;
+    width: 350px;
+    height: 400px;
+    margin-left: 300px;
+    border-radius: 10px;
+    border: 4px solid skyblue;
+
+
+}
+
+.Login a {
+    text-decoration: none;
+    color: white;
+        font-size: 20px;
+    
+}
+
+.Login a:hover{
+    
+    transition: 1s ease;
+}
+.Login {
+    
+    background-color: rgb(42, 211, 107);
+    color: white;
+    width:200px;
+    height: 50px;
+   border: none;
+   border-radius: 30px; 
+    position: absolute;
+    margin-left: 1650px;
+    margin-top:-1410px
+    
+    
+
+}
+.Login:hover {
+    background-color: orange;
+    color:greenyellow;
+    transition: .3s ease;
+}
